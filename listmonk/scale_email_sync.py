@@ -63,6 +63,8 @@ class RegData:
             user=db_config.get("user", "admin"),
             password=db_config.get("password", ""),
             database=db_config.get("database", "scalereg"),
+            ssl={"ca": "/etc/ssl/certs/rds-combined-ca-bundle.pem"},
+            ssl_mode="VERIFY_IDENTITY",
         )
         cursor = db.cursor()
         cursor.execute(

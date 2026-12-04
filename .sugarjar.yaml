@@ -1,3 +1,3 @@
 on_push: [lint]
 lint:
-  - black -l 80 .
+  - pipx run black==25.12.0 -l 80 .

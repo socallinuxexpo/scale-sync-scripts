@@ -126,6 +126,8 @@ class TestRegData:
             user="testuser",
             password="testpass",
             database="testdb",
+            ssl={"ca": "/etc/ssl/certs/rds-combined-ca-bundle.pem"},
+            ssl_mode="VERIFY_IDENTITY",
         )
 
         # Verify query execution
